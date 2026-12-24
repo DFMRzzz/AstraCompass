@@ -1,13 +1,15 @@
 # 星海罗盘 · Astra Compass
 
 **《明日方舟》集成战略「沉沦者的黑流树海」非官方路线规划助手**  
-Windows x64 · 本地运行 · 计划免费提供
+Windows x64 · 本地运行 · 免费使用
 
 > 两个「未知的诡秘」，哪边更可能遇到不期而遇？绕路去一趟行商，行动力还够出层吗？星海罗盘可以帮你比较。你随时可以改道，位置确认后再看新的建议。
 
-## 下载进度
+## 下载 Windows 便携版
 
-公开下载准备中。本仓库先提供使用说明与问题反馈。Windows 便携包将通过 GitHub Releases 提供，开放后会在这里更新下载入口。
+[下载星海罗盘 1.0.0 · Windows x64](https://github.com/DFMRzzz/AstraCompass/releases/download/v1.0.0/AstraCompass-1.0.0-Windows-x64.zip)　·　[版本说明](https://github.com/DFMRzzz/AstraCompass/releases/tag/v1.0.0)　·　[校验文件](https://github.com/DFMRzzz/AstraCompass/releases/download/v1.0.0/SHA256SUMS.txt)
+
+核对 SHA-256 后完整解压，保留同级依赖目录，运行 `AstraCompass.exe`。无需另装 Python。Assets 中的 Source code 压缩包不含 Windows 程序。
 
 [快速入门](docs/quick-start.md)　·　[常见问题](docs/faq.md)　·　[隐私与群星计划](PRIVACY.md)　·　[版本记录](CHANGELOG.md)
 

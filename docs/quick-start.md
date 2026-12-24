@@ -2,7 +2,7 @@
 
 [返回主页](../README.md)　·　[常见问题](faq.md)
 
-以下步骤适用于 Windows x64 便携版。下载开放情况见主页。
+以下步骤适用于 Windows x64 便携版。[下载 v1.0.0](https://github.com/DFMRzzz/AstraCompass/releases/tag/v1.0.0)。
 
 ## 1　解压后启动
 

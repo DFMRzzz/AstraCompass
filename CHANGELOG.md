@@ -2,7 +2,7 @@
 
 [返回主页](README.md)　·　[快速入门](docs/quick-start.md)
 
-## 1.0.0 · 首版预告
+## 1.0.0 · 2026-12-25
 
 面向 Windows x64 和「沉沦者的黑流树海」。
 
@@ -12,4 +12,4 @@
 - 支持昼夜主题及静态、Flash 和 Max 效果。
 - 群星计划默认关闭，当前未接入在线接收端。
 
-公开下载开放后，可从对应版本的 Releases 页面手动更新。
+[下载与版本说明](https://github.com/DFMRzzz/AstraCompass/releases/tag/v1.0.0)。

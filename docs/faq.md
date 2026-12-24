@@ -4,7 +4,7 @@
 
 ### 为什么下载的文件里找不到程序？
 
-安装包开放后，请在对应 Release 的 Assets 中选择带 `Windows-x64.zip` 的附件。GitHub 自动提供的 Source code 压缩包只包含仓库文件。下载便携包后请完整解压，保留程序旁的 `_internal` 文件夹。
+请在 [v1.0.0 Release](https://github.com/DFMRzzz/AstraCompass/releases/tag/v1.0.0) 的 Assets 中选择带 `Windows-x64.zip` 的附件。GitHub 自动提供的 Source code 压缩包只包含仓库文件。下载便携包后请完整解压，保留程序旁的 `_internal` 文件夹。
 
 ### 系统提示发行者未知，怎么办？
 
