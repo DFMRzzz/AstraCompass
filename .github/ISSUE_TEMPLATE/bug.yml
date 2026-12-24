@@ -1,0 +1,52 @@
+name: 问题反馈
+description: 报告启动、地图识别、概率展示或路线规划问题
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先隐去昵称、UID、私人路径和聊天信息。无需提供原始存档、录屏或完整日志。
+  - type: input
+    id: app-version
+    attributes:
+      label: 星海罗盘版本
+      placeholder: "例如 1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 出现问题的功能
+      options:
+        - 启动与更新
+        - 地图和库存识别
+        - 星谕
+        - 星引
+        - 地图贴图与停帧
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows 版本、显示缩放和窗口模式
+      placeholder: "如 Windows 11、125%、窗口化"
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤与当时局面
+      description: 涉及地图时请描述楼层、位置、行动力及相关物品余次。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 实际结果
+    validations:
+      required: true

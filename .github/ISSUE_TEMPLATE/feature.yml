@@ -1,0 +1,26 @@
+name: 功能建议
+description: 提出一个能改善探索或物品取舍体验的建议
+title: "[建议] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        公开问题请隐去个人信息。描述一个具体局面通常最有帮助。
+  - type: textarea
+    id: situation
+    attributes:
+      label: 在什么场景遇到了困难？
+      placeholder: "比如有两件同名加工品，想快速对照各自的余次。"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 希望助手怎样改进？
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 举一个能看出改进效果的例子
+      description: 可选。请只填写与功能有关的内容。
